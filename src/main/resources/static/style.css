@@ -1,0 +1,25 @@
+
+footer{
+    background-color: #001a4d;
+    color: white;
+    font-family: 'Cooper Black', serif;">
+
+}
+/* Custom Navbar Toggler */
+.navbar-toggler.custom-toggler {
+    border: none; /* Remove default border */
+    background-color: transparent; /* Transparent background */
+    position: relative;
+    width: 40px;
+    height: 40px;
+}
+
+
+/* Space between lines */
+.navbar-toggler-icon::before {
+    margin-bottom: 5px;
+}
+
+.navbar-toggler-icon::after {
+    margin-top: 5px;
+}

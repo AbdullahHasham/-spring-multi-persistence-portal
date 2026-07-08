@@ -1,0 +1,25 @@
+<div th:fragment="navbar">
+    <nav class="navbar navbar-expand-sm" style="background-color: #001a4d; font-family: 'Cooper Black', serif;">
+        <div class="container-fluid">
+            <a class="navbar-brand text-uppercase text-white" th:href="@{/index}">The ArticleWorld
+                <img th:src="@{/images/Logo.jpeg}"
+                     alt="Logo" width="40px" height="40px" class="d-inline-block align-text-top">
+            </a>
+            <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link text-white" th:classappend="${page == 'home' ? 'active bg-warning text-dark' : ''}" th:href="@{/index}" th:text="#{navbar.home}">Home</a>
+                    <a class="nav-link text-white" th:classappend="${page == 'addArticle' ? 'active bg-warning text-dark' : ''}" th:href="@{/index/addArticle}" th:text="#{navbar.addArticle}">Add an Article</a>
+                    <a class="nav-link text-white" th:classappend="${page == 'authors' ? 'active bg-warning text-dark' : ''}" th:href="@{/author}" th:text="#{navbar.authors}">All Authors</a>
+                    <a class="nav-link text-white" th:classappend="${page == 'addAuthor' ? 'active bg-warning text-dark' : ''}" th:href="@{/author/addAuthor}" th:text="#{navbar.addAuthor}">Add an Author</a>
+                    <a class="nav-link text-white" th:classappend="${page == 'magazines' ? 'active bg-warning text-dark' : ''}" th:href="@{/magazine}" th:text="#{navbar.magazine}">All Magazines</a>
+                    <a class="nav-link text-white" th:classappend="${page == 'addMagazine' ? 'active bg-warning text-dark' : ''}" th:href="@{/magazine/addMagazine}" th:text="#{navbar.addMagazine}">Add a Magazine</a>
+                    <a class="nav-link text-white" th:href="@{/sessionHistory}"  th:text="#{navbar.sessionHistory}">Session History</a>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+</div>

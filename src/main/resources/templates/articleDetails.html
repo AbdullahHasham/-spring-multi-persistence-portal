@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Article Details</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css">
+</head>
+<body>
+<div class="container mt-5">
+    <h1 th:text="${article.title}">Article Title</h1>
+    <p><strong>Word Count:</strong> <span th:text="${article.wordCount}">0</span></p>
+    <p><strong>Genre:</strong> <span th:text="${article.magazine.genre}"></span></p>
+    <p><strong>Magazine:</strong> <span th:text="${article.magazine.name}">Magazine Name</span></p>
+    <h3>Authors:</h3>
+    <ul>
+        <li th:each="author : ${article.authors}">
+            <strong>Name:</strong><a th:href="@{/author/{id}(id=${author.id})}" th:text="${author.name}">Author Name</a><br>
+            <strong>DateOfBirth:</strong> <span th:text="${author.dateOfBirth}">0</span><br>
+            <strong>Nationality:</strong> <span th:text="${author.nationality}">Nationality</span>
+        </li>
+    </ul>
+    <a th:href="@{/index}" class="btn btn-secondary">Back to Articles Page</a>
+    <a th:href="@{/author}" class="btn btn-secondary">Go to Authors Page</a>
+
+</div>
+</body>
+</html>

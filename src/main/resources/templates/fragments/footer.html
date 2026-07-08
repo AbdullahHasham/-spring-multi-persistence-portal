@@ -1,0 +1,56 @@
+<div th:fragment="footer">
+    <footer class="d-flex justify-content-evenly bg-dark-subtle text-orange mt-4 p-3"
+            style="background-color: #001a4d; color: white; font-family: 'Cooper Black', serif;">
+
+        <!-- Quick Links -->
+        <div class="col-md-6 col-lg-6 col-xl-2">
+            <div class="footer-item">
+                <h4 class="text-white mb-4" th:text="#{footer.quicklinks}">Quick Links</h4>
+                <a href="#" class="d-block text-decoration-none mb-2 text-white">
+                    <i class="fas fa-angle-right me-2"></i><span th:text="#{footer.about}">About Us</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Support -->
+        <div class="col-md-6 col-lg-6 col-xl-3">
+            <div class="footer-item">
+                <h4 class="text-white mb-4" th:text="#{footer.support}">Support</h4>
+                <a href="#" class="d-block text-decoration-none mb-2 text-white">
+                    <i class="fas fa-angle-right me-2"></i><span th:text="#{footer.support}">Support</span>
+                </a>
+                <a href="#" class="d-block text-decoration-none mb-2 text-white">
+                    <i class="fas fa-angle-right me-2"></i><span th:text="#{footer.faq}">FAQ</span>
+                </a>
+                <a href="#" class="d-block text-decoration-none mb-2 text-white">
+                    <i class="fas fa-angle-right me-2"></i><span th:text="#{footer.help}">Help</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-md-6 col-lg-6 col-xl-3">
+            <div class="footer-item">
+                <h4 class="text-white mb-4" th:text="#{footer.contactinfo}">Contact Info</h4>
+                <div class="p-2">
+                    <i class="bi bi-envelope me-2"></i>
+                    <a href="mailto:contact@articleworld.com" class="text-white">
+                        <span th:text="#{footer.contactemail}"></span> contact@articleworld.com
+                    </a>
+                </div>
+            </div>
+            <a href="?lang=en" class="text-white">English</a> |
+            <a href="?lang=nl" class="text-white">Dutch</a>|
+            <a href="?lang=fr" class="text-white">Français</a>
+        </div>
+    </footer>
+
+    <!-- Copyright -->
+    <footer class="footer text-center text-white mt-4" style="background-color: #001a4d; padding: 15px 0;color: white; font-family: 'Cooper Black', serif;">
+        <div class="container">
+            <p class="mb-0" >
+                &copy; 2024 The ArticleWorld News & Media Limited or its affiliated companies.</p>
+        </div>
+    </footer>
+
+</div>

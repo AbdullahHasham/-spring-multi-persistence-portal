@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Author Details</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css">
+</head>
+<body>
+<div class="container mt-5">
+    <h1 th:text="${author.name}">Author Name</h1>
+    <p><strong>Gender:</strong> <span th:text="${author.gender}">Author Gender</span></p>
+    <p><strong>Date Of Birth:</strong> <span th:text="${author.dateOfBirth}"> Date Of Birth</span></p>
+    <strong>Nationality:</strong> <span th:text="${author.nationality}">Nationality</span>
+
+
+
+    <h3>Articles:</h3>
+    <ul>
+        <li th:each="article:${author.articles}">
+            <strong>Title:</strong>  <a th:href="@{/index/{id}(id=${article.id})}" th:text="${article.title}">Article Title</a><br>
+            <strong>Word Count:</strong> <span th:text="${article.wordCount}"></span><br>
+            <strong>Magazine:</strong> <span th:text="${article.magazine.name}"></span>
+        </li>
+    </ul>
+
+    <a th:href="@{/author}" class="btn btn-secondary">Back to Authors Page</a>
+    <a th:href="@{/index}" class="btn btn-secondary">Go to Articles Page</a>
+
+</div>
+
+<div th:replace="~{fragments/footer :: footer}"></div>
+</body>
+</html>
